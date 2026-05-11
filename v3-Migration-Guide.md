@@ -6,19 +6,6 @@ Version 3 (v3) of the AB2D API is currently under development. The information o
 
 Please disregard any instructions or guidance on this page until that time.
 
-
-## Table of contents
-- [Migration Overview](#migration-overview)
-- [Why migrate to v3](#why-migrate-to-v3)
-    - [More timely data](#more-timely-data)
-    - [Fewer missing enrollees](#fewer-missing-enrollees)
-    - [Resolved duplicate patient Records](#resolved-duplicate-patient-records)
-    - [Automatic claims deduplication](#automatic-claims-deduplication)
-    - [Improved FHIR conformance](#improved-fhir-conformance)
-    - [More complete picture of care](#more-complete-picture-of-care)
-    - [New and improved synthetic data](#new-and-improved-synthetic-data)
-    - [Faster, filtered data downloads](#faster-filtered-data-downloads)
-
 ## Migration overview
 
 This guide helps you migrate from AB2D v1/v2 to version 3 (v3). AB2D v3 is currently available to Early Adopter participants. Key changes include:
