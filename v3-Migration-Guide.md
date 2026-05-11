@@ -29,7 +29,7 @@ AB2D v3 continues to return only the ExplanationOfBenefit (EOB) resource type wi
 ## Why migrate to v3
 AB2D v3 introduces meaningful improvements to the timeliness and quality of the claims data available to PDP sponsors.
 
-### More timely data
+### More timely data <!-- omit in toc -->
 Claims data in v3 is refreshed weekly on Mondays for Parts A and B, compared to the Friday weekly cadence in v1/v2. The lag between claim adjudication and availability in AB2D is reduced from up to 2 weeks to 0-7 days, enabling more timely and targeted health interventions.
 
 ### Fewer missing enrollees
