@@ -170,5 +170,3 @@ More information to come.
 
 ## Questions or feedback?
 If you have questions about migrating to v3 or encounter issues during the Early Adopter Program, contact the AB2D team at [ab2d@cms.hhs.gov](mailto:ab2d@cms.hhs.gov)
-
-[current data dictionary](https://ab2d.cms.gov/assets/downloads/ab2d-data-dictionary.xlsx)
