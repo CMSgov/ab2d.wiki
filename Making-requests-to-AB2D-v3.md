@@ -6,6 +6,8 @@ Version 3 (v3) of the AB2D API is currently under development. The information o
 
 Please disregard any instructions or guidance on this page until that time.
 
+## Making requests to AB2D v3
+
 AB2D v3 uses similar endpoints and workflows to AB2D v2. You can follow the same steps as you did in v2 to access v3 data, with the addition of the typeFIlter parameter.
 
 You’ll still need a bearer token to call the API. Use the production identity provider (idm.cms.gov), production URL (api.ab2d.cms.gov), and credentials issued by the AB2D team to access production data.
