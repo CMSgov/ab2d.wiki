@@ -8,7 +8,7 @@ Please disregard any instructions or guidance on this page until that time.
 
 ## Making requests to AB2D v3
 
-AB2D v3 uses similar endpoints and workflows to AB2D v2. You can follow the same steps as you did in v2 to access v3 data, with the addition of the typeFIlter parameter.
+AB2D v3 uses similar endpoints and workflows to AB2D v2. You can follow the same steps as you did in v2 to access v3 data, with the addition of the _typeFIlter parameter.
 
 You’ll still need a bearer token to call the API. Use the production identity provider (idm.cms.gov), production URL (api.ab2d.cms.gov), and credentials issued by the AB2D team to access production data.
 
@@ -46,5 +46,26 @@ You can cancel a job, but only if it hasn’t been completed.
 ```
 DELETE /api/v3/fhir/Job/{job_uuid}/$status
 ```
+### Using the _typeFilter paramter
+v3 introduces the _typeFilter parameter for Bulk FHIR exports. AB2D v3 supports filtering ExplanationOfBenefit resources by service date using _typeFilter. A date range can be defined by providing less than `lt` and/or greater than `gt` values. This parameter can be included in a request one or more times.
 
+#### Examples:
+
+`service-date=gt2023-01-02&service-date=lt2023-05-01` - defines a range between January 2nd, 2023 and May 1st, 2023
+
+`service-date=gt2023-01-02` - defines a range between January 2nd, 2023 and today
+
+`service-date=lt2023-05-01` - defines a range from the earliest available records until May 1st, 2023
+
+
+#### Notice that the value of the _typeFilter param is a url-encoded FHIR REST API query:
+
+If the REST query would normally look like this: `ExplanationOfBenefit?service-date=gt2022-01-01`
+
+The encoded parameter would look like this: `ExplanationOfBenefit%3Fservice-date%3Dgt2022-01-01`
+
+The following is an example of entire sandbox endpoint with _typeFilter utilized for a three month service date range:
+```
+https://sandbox.ab2d.cms.gov/api/v2/fhir/Patient/$export?_typeFilter=ExplanationOfBenefit%3Fservice-date%3Dgt2022-01-01%26service-date%3Dlt2022-04-01
+```
 
