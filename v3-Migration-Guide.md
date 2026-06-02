@@ -6,6 +6,23 @@ Version 3 (v3) of the AB2D API is currently under development. The information o
 
 Please disregard any instructions or guidance on this page until that time.
 
+## Table of contents
+- [Migration overview](#migration-overview)
+- [Why migrate to v3](#why-migrate-to-v3)
+- [v3 Data Dictionary](#v3-data-dictionary)
+- [Breaking changes in v3](#breaking-changes-in-v3)
+  - [Breaking changes to the ExplanationOfBenefit resource](#breaking-changes-to-the-explanationofbenefit-resource)
+  - [Requesting data from the new v3 endpoint](#requesting-data-from-the-new-v3-endpoint)
+  - [New extension and code system URLs](#new-extension-and-code-system-urls)
+  - [How to update your codebase](#how-to-update-your-codebase)
+- [Major Updates](#major-updates)
+  - [A change to the primary beneficiary identifier](#a-change-to-the-primary-beneficiary-identifier)
+  - [Different resource IDs between versions](#different-resource-ids-between-versions)
+  - [Filtering claims with _typeFilter](#filtering-claims-with-_typefilter)
+  - [Data refresh frequency](#data-refresh-frequency)
+- [Transition timeline](#transition-timeline)
+- [Questions or feedback?](#questions-or-feedback)
+
 ## Migration overview
 
 This guide helps you migrate from AB2D v1/v2 to version 3 (v3). AB2D v3 is currently available to Early Adopter participants. Key changes include:
