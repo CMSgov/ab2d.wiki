@@ -1,1 +1,1 @@
-Welcome to the ab2d wiki!
+Welcome to the AB2D wiki!
