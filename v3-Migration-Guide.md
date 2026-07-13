@@ -75,7 +75,7 @@ These improvements support PDP sponsor use cases such as Medication Therapy Mana
 ## v3 Data Dictionary
 The AB2D v3 Data Dictionary provides the complete field-by-field mapping between v2 and v3, including the v2 FHIR element path, the v3 FHIRPath expression, the change type, and whether the change is breaking.
 
-[Download the AB2D v3 Data Dictionary](#AB2D.cms.gov)
+[Download the AB2D v3 Data Dictionary](https://ab2d.cms.gov/assets/downloads/ab2d-v3-data-dictionary-migration.xlsx)
 
 ## Breaking changes in v3
 The majority of the EOB resource (173 of 252 fields) is unchanged. If your integration is focused on common fields like diagnosis codes, procedure codes, payment amounts, and service dates, your migration effort may be minimal.
