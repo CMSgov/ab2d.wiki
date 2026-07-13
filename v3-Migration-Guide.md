@@ -81,7 +81,7 @@ The AB2D v3 Data Dictionary provides the complete field-by-field mapping between
 The majority of the EOB resource (173 of 252 fields) is unchanged. If your integration is focused on common fields like diagnosis codes, procedure codes, payment amounts, and service dates, your migration effort may be minimal.
 
 ### Breaking changes to the ExplanationOfBenefit resource
-The table below summarizes the categories of changes across the ExplanationOfBenefit resource. The [AB2D v3 Data Dictionary](AB2D.cms.gov) provides the complete field-by-field mapping.
+The table below summarizes the categories of changes across the ExplanationOfBenefit resource. The [AB2D v3 Data Dictionary](https://ab2d.cms.gov/assets/downloads/ab2d-v3-data-dictionary-migration.xlsx) provides the complete field-by-field mapping.
 
 | Change type | Count | What it means |
 | ------------- |-------------|-------------|
@@ -140,7 +140,7 @@ https://bluebutton.cms.gov/fhir/StructureDefinition/CLM-QUERY-CD
 ```
 
 ### How to update your codebase
-Search your codebase for references to `bluebutton.cms.gov/resources/variables/` and update each URL to its v3 equivalent. The [AB2D v3 Data Dictionary]() provides the complete mapping of v2 to v3 URLs for every affected field.
+Search your codebase for references to `bluebutton.cms.gov/resources/variables/` and update each URL to its v3 equivalent. The [AB2D v3 Data Dictionary](https://ab2d.cms.gov/assets/downloads/ab2d-v3-data-dictionary-migration.xlsx) provides the complete mapping of v2 to v3 URLs for every affected field.
 
 ## Major Updates
 ### A change to the primary beneficiary identifier
