@@ -64,8 +64,8 @@ Improved FHIR conformance makes it easier to map and aggregate data with other s
 ### More complete picture of care
 Improved data on providers and prescribers makes care coordination easier for prescribers and care teams. Better data quality means improved health interventions in programs that catch drug interactions, reduce unnecessary medications, and lower beneficiary out-of-pocket costs.
 
-### New and improved synthetic data
-Enhanced v3 synthetic datasets in the sandbox environment allow for more reliable testing, development, and validation without exposing sensitive beneficiary information.
+<!-- add this back in after confirming existence of synthetic data ### New and improved synthetic data
+Enhanced v3 synthetic datasets in the sandbox environment allow for more reliable testing, development, and validation without exposing sensitive beneficiary information. -->
 
 ### Faster, filtered data downloads
 New filtering capabilities enable smaller, more customized exports, helping you retrieve only the data you need.
