@@ -85,10 +85,9 @@ The table below summarizes the categories of changes across the ExplanationOfBen
 
 | Change type | Count | What it means |
 | ------------- |-------------|-------------|
-|New StructureDefinition/CodeSystem URL|26 fields|The extension or code system URL has changed from the legacy [bluebutton.cms.gov/resources/variables/](bluebutton.cms.gov/resources/variables/) format to the new [bluebutton.cms.gov/f](bluebutton.cms.gov/f)|
+|New StructureDefinition/CodeSystem URL|28 fields|The extension or code system URL has changed from the legacy [bluebutton.cms.gov/resources/variables/](bluebutton.cms.gov/resources/variables/) format to the new [bluebutton.cms.gov/f](bluebutton.cms.gov/f)|
 |Element moved|43 fields|These elements have moved|
-|Element removed|8 fields|These fields were deprecated or not in use in previous API versions.|
-|Element added|||
+|Element removed|7 fields|These fields were deprecated or not in use in previous API versions.|
 
 ### Requesting data from the new v3 endpoint
 AB2D v3 is located at the same domain as previous versions, but uses a new endpoint path. Migrate to v3 by updating the version from v2 to v3 in your export request URL.
