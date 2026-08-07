@@ -1,10 +1,7 @@
-⚠️ **Draft Notice — AB2D v3 Migration Guide** 
+⚠️ **Important** 
 
-This page is a work in progress and is currently under active construction.
-
-Version 3 (v3) of the AB2D API is currently under development. The information on this page is draft content, subject to change, and should not be considered official until AB2D v3 is formally announced.
-
-Please disregard any instructions or guidance on this page until that time.
+AB2D v3 documentation is subject to change during the Early Adopter Program
+Any issues or feedback on this documentation should be sent to [AB2D@cms.hhs.gov](mailto:AB2D@cms.hhs.gov).
 
 ## Making requests to AB2D v3
 
