@@ -1,6 +1,7 @@
 ⚠️ **Important** 
 
-AB2D v3 documentation is subject to change during the Early Adopter Program
+AB2D v3 documentation is subject to change during the Early Adopter Program.
+
 Any issues or feedback on this documentation should be sent to [AB2D@cms.hhs.gov](mailto:AB2D@cms.hhs.gov).
 
 ## Making requests to AB2D v3
